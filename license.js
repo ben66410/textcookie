@@ -1,0 +1,1 @@
+window.telegramLicense = "gAAAAABojElhH9vTwkpXWKcZRZWpR0pxGe22M6XU-eX9yaaI7pBNZrHZxPncDssszo3-zUuxQ4-vhGkjfbwVcVOV5sJAhmO_mA=="
